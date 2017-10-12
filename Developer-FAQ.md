@@ -28,3 +28,15 @@ See the wiki entry [here](https://github.com/ofxa/openfx/wiki/Extending-OpenFX-G
 
 # Host developer tips
 
+## Suite struct declaration 
+
+On the host application side if a function is unsupported in a suite, set it to NULL instead of adding the function pointer. 
+A plug-in being used in such host may want to know before calling the actual function whether the function actually does something or if it is unimplemented, for example to hide some parameters or exclude some functionalities.
+E.g:
+
+      struct OfxTimeLineSuiteV1 gTimelineSuite = {
+        TimeLineGetTime,
+        NULL /*TimeLineGotoTime*/,
+        TimeLineGetBounds
+      };
+		  
