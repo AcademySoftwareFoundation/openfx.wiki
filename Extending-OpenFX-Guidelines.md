@@ -23,3 +23,16 @@ E.g:
 The ImageEffect suite V2 should re-work all its functions, including the *abort* function to pass the inArgs of the current action, so that a host running concurrent renders with multiple threads knows which render to stop:
 
      int (*abort)(OfxImageEffectHandle imageEffect, OfxPropertySetHandle actionInArgs);
+
+
+# Properties on clips
+
+As described in the [developper FAQ](https://github.com/ofxa/openfx/wiki/Developer-FAQ#output-clip-properties), a property on a clip may be accessed on the output clip as-well.
+
+In OpenFX, the output clip is an abstraction of the actual ImageEffect instance but since a lot of properties would be shared between an ImageEffect instance and a Clip instance, instead of duplicating properties we 
+created the output clip.
+Problem is, the standard is not constrained enough about when the properties can be queried on the output clip instance. 
+Typically, kOfxImageEffectPropPreMultiplication on the output clip can only be known on after the kOfxImageEffectActionGetClipPreferences action has returned. 
+However if a plug-in chooses to get the value of this property within this action, this is undefined behavior and nothing is preventing this to happen.
+
+A good practice would be to document as much as possible these type of unwanted recursions as much as possible in the standard, until we come up with a better abstraction in the standard (maybe for 2.0?)
