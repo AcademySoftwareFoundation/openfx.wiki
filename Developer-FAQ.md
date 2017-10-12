@@ -31,6 +31,9 @@ Reasoning is some properties on the output clip can only be inferred by the resu
 
 For example, kOfxImageEffectPropPreMultiplication on the output clip can only be known on after the kOfxImageEffectActionGetClipPreferences action has returned. Any of the properties set by the kOfxImageEffectActionGetClipPreferences inspected on the output clip during that same action is likely to be wrong, or at best, a good guess from the host.
 
+This may not be clear for a plug-in developer when a property is allowed to be accessed and when not, also it may vary a lot depending on the host application.
+
+The best practice for future reference is to document those corner case in the standard and to avoid using the output clip as much as possible and instead use the ImageEffect instance.
 
 # Host developer tips
 
