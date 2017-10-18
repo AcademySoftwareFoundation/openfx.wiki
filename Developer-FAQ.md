@@ -18,7 +18,7 @@ OpenFX is controlled by an association of software editors and open-source organ
 
 There is none at the moment, but an example implementation can be found on the official [Github repository](http://github.com/ofxa/openfx/tree/master/HostSupport/examples) of the OpenFX association
 
-## How to I submit modifications to the OpenFX standard?
+## How do I submit modifications to the OpenFX standard?
 
 See the wiki entry [here](https://github.com/ofxa/openfx/wiki/Extending-OpenFX-Guidelines)
 
