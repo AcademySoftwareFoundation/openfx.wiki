@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Developer FAQ|Developer FAQ]]
 * [[Extending OpenFX Guidelines]]
 
