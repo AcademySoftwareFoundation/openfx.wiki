@@ -2,9 +2,9 @@ This page is meant to gather guidelines and tips to extend or modify the OpenFX 
 
 # Submit a proposal or bug report to review
 
-* First, a new standard change proposal should be submitted in the [issue tracker page](https://github.com/ofxa/openfx/issues)
+* First, a new standard change proposal should be submitted in the [issue tracker page](https://github.com/ofxa/openfx/issues). Please use the [standard-change proposal template](http://github.com/ofxa/openfx/issues/new?template=standard-change.md) rather than opening a normal issue. That template contains the standard-change workflow checklist.
 
-* The issue should be labelled by the repository maintainers according to its nature: bug-fix, enhancement, etc... and also a version milestone, e.g: 1.5, 2.0, etc...
+* The issue should be labelled by the repository maintainers according to its nature: bug-fix, enhancement, etc... and also (optionally, once this is known) a version milestone, e.g: 1.5, 2.0, etc...
 
 * Once the discussion has agreed onto a potential solution, one should actually implement the proposal
 
